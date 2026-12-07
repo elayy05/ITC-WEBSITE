@@ -1,47 +1,49 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio | Home</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | My Website</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <h2 class="logo">MyPortfolio.</h2>
-
-    <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="cv.html">My CV</a>
-    </nav>
+  <a class="logo" href="index.html">&#10022; My Website</a>
+  <nav aria-label="Main menu"><ul>
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="about.html" >About me</a></li>
+    <li><a href="cv.html" >My CV</a></li>
+  </ul></nav>
 </header>
-
-<section class="home">
-    <div class="home-text">
-        <p class="welcome">WELCOME TO MY WEBSITE!</p>
-
-        <h1>Hello, I'm <span>Alexene!</span></h1>
-
-        <h3>First Year IT Student</h3>
-
-        <p>
-            Welcome to my personal portfolio.
-            This website is a little introduction about
-            who I am, my interests, and my journey as
-            an Information Technology student.
-        </p>
-
-        <a href="about.html" class="btn">Explore More</a>
-    </div>
-
-    <div class="home-image">
-        <img src="images/myphoto.jpg" alt="My Profile Picture">
-    </div>
+<main>
+<section class="hero">
+  <div>
+    <span class="eyebrow">1st year IT student</span>
+    <h1><span class="gold">Draw your next card.</span></h1>
+    <p>Hi, I'm Alexene Thomas G. Estrada. I'm an IT student building my deck of skills one lesson at a time. Step into my arena and see the cards I've played so far.</p>
+    <a class="btn" href="about.html">Start the duel</a>
+  </div>
+  <div class="hanger ">
+  <span class="pin"></span>
+  <div class="swing">
+    <span class="rope l"></span><span class="rope r"></span>
+    <div class="glow"></div>
+    <figure class="ygo">
+      <div class="top"><span>My Portfolio</span><span class="attr">&#10022;</span></div>
+      <div class="lvl">Level 1 &#9733;</div>
+      <div class="art"><img src="images/myphoto.jpg" alt="Trading card artwork"></div>
+      <div class="type">[ Your Future IT and Web Developer ]</div>
+      <div class="desc">A first year IT student who never stops learning. Armed with HTML, CSS and endless curiosity, and works well with others.</div>
+      <div class="atk">ATK/ 2500 &nbsp; DEF/ 2000</div>
+    </figure>
+  </div>
+</div>
 </section>
-
-<footer>
-</footer>
-
-</body>
-</html>
+<div class="three">
+  <a class="panel" href="about.html"><h2>Player card</h2><p>My story, hobbies and goals.</p></a>
+  <a class="panel" href="cv.html"><h2>Deck list</h2><p>My education, projects and skills.</p></a>
+  <div class="panel"><h2>Now training</h2><ul class="tags"><li>HTML</li><li>CSS</li><li>Java</li></ul></div>
+</div>
+</main>
+<footer></footer>
+</body></html>
